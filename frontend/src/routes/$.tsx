@@ -1,15 +1,10 @@
 /**
- * The showcase's other pages: "/foundations/color", "/components/button". An app's repo gets -app/$.tsx instead.
+ * Any address no other page matches: the root's "Page not found".
  */
-import { createFileRoute } from "@tanstack/react-router";
-import { Showcase } from "../../../packages/design-system-showcase/src";
+import { createFileRoute, notFound } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/$")({
-	component: ShowcasePage,
+	loader: () => {
+		throw notFound();
+	},
 });
-
-function ShowcasePage() {
-	const { _splat } = Route.useParams();
-
-	return <Showcase page={_splat ?? ""} />;
-}
