@@ -6,7 +6,8 @@ This app is a pnpm workspace with a separate frontend and backend.
 frontend/                  Vite + React single-page app (static files, served from /)
 backend/                   Hono API, every route under /api
 shared/                    types used by both (optional: rename or delete it freely)
-packages/design-system/    the design system: components, tokens, fonts and docs (@major/design-system)
+packages/design-system/    the design system: components, tokens, fonts and docs (@major/design-system); a placeholder
+                           until `major design-system add` puts the app's system here when the app is created
 ```
 
 `pnpm dev` runs both: Vite on `$PORT`, the backend on 3002. Vite proxies `/api/*` to the backend, so the app behaves like production, where `/api/*` goes to the backend and every other path goes to the frontend.
