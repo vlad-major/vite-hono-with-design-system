@@ -4,6 +4,7 @@
 	"type": "module",
 	"exports": {
 		".": "./src/index.ts",
+		"./layers.css": "./layers.css",
 		"./styles.css": "./styles.css"
 	},
 	"devDependencies": {
